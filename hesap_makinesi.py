@@ -36,4 +36,4 @@ elif islem == "4":
     else:
         print("\nHata: Bir sayı sıfıra bölünemez!")
 else:
-    print("\nHata: Geçersiz işlem seçimi!")
+    print("\nHata: Geçersiz işlem  seçimi!")
