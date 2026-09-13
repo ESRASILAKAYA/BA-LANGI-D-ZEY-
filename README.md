@@ -1,2 +1,2 @@
-# BA-LANGI-D-ZEY-
+Başlangiç
 başlangıç düzeyi çalışmalarım bu depoda yer almakta
